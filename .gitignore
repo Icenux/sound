@@ -1,0 +1,12 @@
+# Build output (packaging/package.sh)
+dist/
+
+# Secrets and local environment
+.env
+.env.*
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
